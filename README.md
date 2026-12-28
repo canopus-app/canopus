@@ -6,7 +6,7 @@ Gratuit. Disponible sur Windows 10 et 11. Français et anglais uniquement pour l
 
 ### [Télécharger Canopus](https://github.com/canopus-app/canopus/releases/latest/download/Canopus-setup.exe)
 
-![Interface de Canopus](images/canopus.png)
+![Interface de Canopus](images/canopus_all.png)
 
 Canopus récupère automatiquement les informations de tes parties. Lance simplement l'application avant de jouer.
 
@@ -16,13 +16,20 @@ Canopus récupère automatiquement les informations de tes parties. Lance simple
 
 Consulte les statistiques de tes sessions de jeu : gains et pertes de MMR, victoires, défaites et performances par mode de jeu.
 
+![Écran des sessions](images/canopus_sessions.png)
+
+
 ### Historique des parties
 
 Retrouve le détail de chaque match, notamment le score, les buts, les arrêts et les démolitions.
 
+![Historique des parties](images/canopus_matches.png)
+
 ### Progression
 
 Visualise l'évolution de ton MMR et de tes rangs au fil du temps. Un calendrier te permet également de retrouver tes parties par date.
+
+![Écran des statistiques](images/canopus_stats.png)
 
 ### Overlay en jeu
 
